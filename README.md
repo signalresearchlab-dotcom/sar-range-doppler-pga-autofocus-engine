@@ -3,13 +3,19 @@
 Industrial aerospace & defense radar DSP engine implementing 2D X-Band (9.65 GHz) LFM Chirp Range-Doppler Algorithm (RDA), Hyperbolic Range Cell Migration Correction (RCMC), and iterative Phase Gradient Autofocus (PGA) to reconstruct razor-sharp 2D radar imagery from phase-corrupted flight captures without external IMU/GPS metadata.
 
 ## Diagnostic Visualizations
+
 Generated diagnostic plots are stored in `plots/`.
 
 ## Quickstart & CLI
-```bash
-pip install numpy matplotlib pytest
-pytest -v
-python3 -m sar_engine --self-test
-python3 generate_artifacts.py
-sha256sum -c data/SHA256SUMS 2>/dev/null || sha256sum -c SHA256SUMS
-python3 generate_artifacts.py
+
+    pip install numpy matplotlib pytest
+    pytest -v
+    python3 -m sar_engine --self-test
+    python3 generate_artifacts.py
+
+## Sample Capture & Provenance
+
+- Format: X-Band (9.65 GHz) complex baseband phase history (`.cf32`)
+- Grid shape: `[128, 256]`
+- Generated artifacts: `data/` (phase history & SHA-256 checksums), `plots/` (4 diagnostic 2D SAR/PGA plots), `reports/` (metrics & provenance JSON)
+- Verification: `sha256sum -c data/SHA256SUMS` (or `SHA256SUMS` at repo root) and `python3 generate_artifacts.py`
