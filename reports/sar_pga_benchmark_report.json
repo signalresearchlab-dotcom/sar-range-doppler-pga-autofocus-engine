@@ -1,0 +1,16 @@
+{
+  "capture_file": "data/xband_sar_5target_phase_error_128x256.cf32",
+  "capture_sha256": "59965bd536a88e5f181087ba1ae8a94d433c0bd4cb8d3fda97221d2ce9309a2b",
+  "radar_band": "X-Band (9.65 GHz)",
+  "grid_shape": "128x256",
+  "blurred_metrics": {
+    "shannon_entropy": 6.6128,
+    "peak_to_mean_contrast_db": 25.25
+  },
+  "pga_focused_metrics": {
+    "shannon_entropy": 6.2413,
+    "peak_to_mean_contrast_db": 29.32
+  },
+  "contrast_gain_db": 4.07,
+  "hardware_status": "NOT_EXECUTED (synthetic 9.65 GHz X-Band 5-target airborne SAR benchmark)"
+}

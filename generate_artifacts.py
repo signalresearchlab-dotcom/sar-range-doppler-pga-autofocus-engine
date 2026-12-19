@@ -79,7 +79,7 @@ def main():
         "capture_file": str(iq_path),
         "capture_sha256": sha256_file(iq_path),
         "radar_band": "X-Band (9.65 GHz)",
-        "grid_shape":,
+        "grid_shape": "128x256",
         "blurred_metrics": b_met,
         "pga_focused_metrics": f_met,
         "contrast_gain_db": round(f_met["peak_to_mean_contrast_db"] - b_met["peak_to_mean_contrast_db"], 2),
