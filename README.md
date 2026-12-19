@@ -4,10 +4,10 @@ Industrial aerospace & defense radar DSP engine implementing 2D X-Band (9.65 GHz
 
 ## Diagnostic Visualizations
 
-![Raw SAR and RCMC Compression](plots/01_raw_sar_and_rcmc_compression.png)
-![SAR 2D Image Before and After PGA](plots/02_sar_2d_image_before_after_pga.png)
-![PGA Recovered Phase Error](plots/03_pga_recovered_phase_error.png)
-![Cross-Range PSF Impulse Response](plots/04_cross_range_psf_impulse_response.png)
+![Raw SAR and RCMC Compression](https://raw.githubusercontent.com/signalresearchlab-dotcom/sar-range-doppler-pga-autofocus-engine/main/plots/01_raw_sar_and_rcmc_compression.png)
+![SAR 2D Image Before and After PGA](https://raw.githubusercontent.com/signalresearchlab-dotcom/sar-range-doppler-pga-autofocus-engine/main/plots/02_sar_2d_image_before_after_pga.png)
+![PGA Recovered Phase Error](https://raw.githubusercontent.com/signalresearchlab-dotcom/sar-range-doppler-pga-autofocus-engine/main/plots/03_pga_recovered_phase_error.png)
+![Cross-Range PSF Impulse Response](https://raw.githubusercontent.com/signalresearchlab-dotcom/sar-range-doppler-pga-autofocus-engine/main/plots/04_cross_range_psf_impulse_response.png)
 
 ## Quickstart & CLI
 
