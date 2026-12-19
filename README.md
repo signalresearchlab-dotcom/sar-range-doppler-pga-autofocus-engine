@@ -4,7 +4,10 @@ Industrial aerospace & defense radar DSP engine implementing 2D X-Band (9.65 GHz
 
 ## Diagnostic Visualizations
 
-Generated diagnostic plots are stored in `plots/`.
+- `plots/01_raw_sar_and_rcmc_compression.png`
+- `plots/02_sar_2d_image_before_after_pga.png`
+- `plots/03_pga_recovered_phase_error.png`
+- `plots/04_cross_range_psf_impulse_response.png`
 
 ## Quickstart & CLI
 
