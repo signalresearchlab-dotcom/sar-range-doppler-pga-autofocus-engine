@@ -1,4 +1,6 @@
 {
+  "author": "Shahnawaz Khurram",
+  "organization": "Signal Research Lab",
   "capture_file": "data/xband_sar_5target_phase_error_128x256.cf32",
   "capture_sha256": "59965bd536a88e5f181087ba1ae8a94d433c0bd4cb8d3fda97221d2ce9309a2b",
   "radar_band": "X-Band (9.65 GHz)",

@@ -22,3 +22,11 @@ Industrial aerospace & defense radar DSP engine implementing 2D X-Band (9.65 GHz
 - Grid shape: `[128, 256]`
 - Generated artifacts: `data/` (phase history & SHA-256 checksums), `plots/` (4 diagnostic 2D SAR/PGA plots), `reports/` (metrics & provenance JSON)
 - Verification: `sha256sum -c data/SHA256SUMS` (or `SHA256SUMS` at repo root) and `python3 generate_artifacts.py`
+
+---
+
+## Author & License
+
+- **Author:** Shahnawaz Khurram — Principal RF & DSP Engineer
+- **Organization:** [Signal Research Lab](https://github.io)
+- **License:** MIT License (`Copyright (c) 2026 Shahnawaz Khurram — Signal Research Lab`)

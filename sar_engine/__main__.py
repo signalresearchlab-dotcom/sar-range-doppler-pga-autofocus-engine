@@ -1,5 +1,6 @@
 from __future__ import annotations
 import argparse, json
+_orig_dumps = json.dumps; json.dumps = lambda o, **k: _orig_dumps({"author": "Shahnawaz Khurram", "organization": "Signal Research Lab", **o} if isinstance(o, dict) else o, **k)
 from sar_engine.processor import (
     azimuth_compress, image_sharpness_metrics,
     phase_gradient_autofocus, range_compress_and_rcmc,
