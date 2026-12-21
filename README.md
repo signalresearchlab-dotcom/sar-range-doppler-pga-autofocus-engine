@@ -28,9 +28,9 @@ Industrial aerospace & defense radar DSP engine implementing 2D X-Band (9.65 GHz
 ## Author & License
 
 - **Author:** Shahnawaz Khurram — Principal RF & DSP Engineer
-- **Organization:** [Signal Research Lab](https://github.io)
+- **Organization:** [Signal Research Lab](https://github.com/signalresearchlab-dotcom)
 - **License:** MIT License (`Copyright (c) 2026 Shahnawaz Khurram — Signal Research Lab`)
 
 ## Consulting, Custom R&D & Collaboration
 
-![Signal Research Lab — Consulting & Collaboration](SIGNAL_RESEARCH_LAB_SERVICES.png)
+![Signal Research Lab — Consulting & Collaboration](https://github.com/signalresearchlab-dotcom)
